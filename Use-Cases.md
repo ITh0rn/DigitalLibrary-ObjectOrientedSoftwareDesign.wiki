@@ -1,1 +1,1 @@
-![Use Cases](file:///C:/Users/angel/Desktop/Object-Oriented-Project-2017-18/Foto%20Use%20Cases/Model2nd.jpg)
+![Use Cases](https://github.com/TheNarcos97/Object-Oriented-Project-2017-18/blob/master/Foto%20Use%20Cases/Model2nd.jpg)
